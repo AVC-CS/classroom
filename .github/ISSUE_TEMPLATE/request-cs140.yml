@@ -46,6 +46,7 @@ body:
         - AP4L5
         - AP4L6
         - FQ1
+        - FQ2
     validations:
       required: true
   - type: input

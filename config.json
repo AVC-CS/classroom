@@ -212,6 +212,10 @@
         "FQ1": {
           "template": "CS140FQ1Starter",
           "requires_code": true
+        },
+        "FQ2": {
+          "template": "CS140FQ2Starter",
+          "requires_code": true
         }
       },
       "semester": "fa26",
